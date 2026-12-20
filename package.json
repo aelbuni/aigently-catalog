@@ -13,5 +13,10 @@
     "summarize:rules": "npm run summarize:rules -w @aigently/pipeline",
     "synthesize:guardrails": "npm run synthesize:guardrails -w @aigently/pipeline",
     "export:catalog": "npm run export:catalog -w @aigently/pipeline"
+  },
+  "overrides": {
+    "@esbuild-kit/core-utils": {
+      "esbuild": "0.25.12"
+    }
   }
 }
