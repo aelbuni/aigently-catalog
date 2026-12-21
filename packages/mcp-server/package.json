@@ -39,8 +39,8 @@
     "@modelcontextprotocol/sdk": "^1.32.0"
   },
   "devDependencies": {
-    "@types/node": "^25",
-    "typescript": "^6"
+    "@types/node": "^26",
+    "typescript": "^7"
   },
   "files": [
     "dist/",
